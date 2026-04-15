@@ -1,4 +1,4 @@
-import ExerciseLayout from '../components/ExerciseLayout'
+import ExerciseLayout from "../components/ExerciseLayout";
 
 /*
  * EXERCISE 3 — Display an image
@@ -15,8 +15,8 @@ import ExerciseLayout from '../components/ExerciseLayout'
  */
 export default function Exercise3() {
   const imageUrl =
-    'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop'
-  const imageAlt = 'Mountain landscape with a lake at sunset'
+    "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&auto=format&fit=crop";
+  const imageAlt = "Mountain landscape with a lake at sunset";
 
   return (
     <ExerciseLayout
@@ -24,17 +24,18 @@ export default function Exercise3() {
       title="Display an image"
       instructions={
         <>
-          Variables <code>imageUrl</code> and <code>imageAlt</code> are already defined.
-          Add an <code>&lt;img&gt;</code> tag inside the placeholder below and use those variables.
+          Variables <code>imageUrl</code> and <code>imageAlt</code> are already
+          defined. Add an <code>&lt;img&gt;</code> tag inside the placeholder
+          below and use those variables.
         </>
       }
     >
       <div className="py-4">
         <div className="bg-gray-100 border-2 border-dashed border-gray-300 rounded-xl min-h-48 flex items-center justify-center text-gray-400 text-sm">
           {/* TODO: replace this comment with an <img> using imageUrl and imageAlt */}
-          Image goes here
+          <img src={imageUrl} alt={imageAlt} className="w-full rounded-xl" />
         </div>
       </div>
     </ExerciseLayout>
-  )
+  );
 }

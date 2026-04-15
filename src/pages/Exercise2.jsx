@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import ExerciseLayout from '../components/ExerciseLayout'
+import { useState } from "react";
+import ExerciseLayout from "../components/ExerciseLayout";
 
 /*
  * EXERCISE 2 — Add a missing button
@@ -13,11 +13,11 @@ import ExerciseLayout from '../components/ExerciseLayout'
  * Expected result: a styled "Submit" button appears at the bottom of the form.
  */
 export default function Exercise2() {
-  const [submitted, setSubmitted] = useState(false)
+  const [submitted, setSubmitted] = useState(false);
 
   function handleSubmit(e) {
-    e.preventDefault()
-    setSubmitted(true)
+    e.preventDefault();
+    setSubmitted(true);
   }
 
   return (
@@ -26,14 +26,17 @@ export default function Exercise2() {
       title="Add a missing button"
       instructions={
         <>
-          The feedback form below is fully wired up — but the <strong>Submit button is missing</strong>.
-          Add a <code>&lt;button type=&quot;submit&quot;&gt;</code> inside the form.
+          The feedback form below is fully wired up — but the{" "}
+          <strong>Submit button is missing</strong>. Add a{" "}
+          <code>&lt;button type=&quot;submit&quot;&gt;</code> inside the form.
         </>
       }
     >
       <form onSubmit={handleSubmit} className="flex flex-col gap-4 py-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Name</label>
+          <label className="block text-sm font-medium text-gray-700 mb-1">
+            Name
+          </label>
           <input
             type="text"
             placeholder="Your name"
@@ -41,7 +44,9 @@ export default function Exercise2() {
           />
         </div>
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">Message</label>
+          <label className="block text-sm font-medium text-gray-700 mb-1">
+            Message
+          </label>
           <textarea
             rows={3}
             placeholder="Your message..."
@@ -50,11 +55,19 @@ export default function Exercise2() {
         </div>
 
         {/* TODO: add a submit button here */}
+        <button
+          type="submit"
+          className="px-6 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700 transition-colors"
+        >
+          Submit
+        </button>
 
         {submitted && (
-          <p className="text-green-600 font-medium text-sm">✅ Form submitted successfully!</p>
+          <p className="text-green-600 font-medium text-sm">
+            ✅ Form submitted successfully!
+          </p>
         )}
       </form>
     </ExerciseLayout>
-  )
+  );
 }
