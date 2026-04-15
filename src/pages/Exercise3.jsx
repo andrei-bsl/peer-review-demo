@@ -31,8 +31,7 @@ export default function Exercise3() {
     >
       <div className="py-4">
         <div className="bg-gray-100 border-2 border-dashed border-gray-300 rounded-xl min-h-48 flex items-center justify-center text-gray-400 text-sm">
-          {/* TODO: replace this comment with an <img> using imageUrl and imageAlt */}
-          Image goes here
+          <img src={imageUrl} alt={imageAlt} className="w-full rounded-xl" />
         </div>
       </div>
     </ExerciseLayout>
